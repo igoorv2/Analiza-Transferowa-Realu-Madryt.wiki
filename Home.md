@@ -1,1 +1,1 @@
-Projekt zaliczeniowy z przedmiotu Metody pozyskiwania i wizualizacji danych. Analiza przedstawia politykę transferowa hiszpańskiego klubu piłkarskiego Real Madryt. Przedstawione zostało 100 najdroższych transferów piłkarskich. Piłkarze w analizie są porównani na różnych płaszczyznach wieku, narodowości, wpływu dla klubu czy pozycji. Dane zostały scrappowane ze strony "https://www.transfermarkt.pl/", stan danych styczeń 2024. 
+Analiza
